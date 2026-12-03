@@ -1,20 +1,18 @@
-Seeder 1.0.1: fixes from a full check of the app.
+Seeder 1.0.2: no more mystery pauses, a guided tour and a new Help centre.
 
-- Re-seeding a .torrent made elsewhere now finishes its file check reliably. Before, an early status update could be read as a failed check and report that the files didn't match.
-- Removing a torrent no longer holds up the screen while a large copy is deleted, and its listing and images are removed with it.
-- Cancel now stops copying into Seeder straight away, and the copy left by a cancelled or failed torrent is deleted instead of taking up space unseen.
-- Two picked files with the same name are both kept ("photo.jpg" and "photo (2).jpg"). Before, one replaced the other.
-- Backups now hold the .torrent files too, so torrents restored on a new phone can be seeded again.
-- A save that fails once (for example while the phone's secure storage is busy) no longer stops later changes from being saved.
-- Fill my login only fills in a saved password on the site's own pages, never on an advert or a page somewhere else.
-- A listing is only detected as published once the upload form has been reached, so opening someone else's torrent page can't mark yours as published.
-- Archive.org: a double tap can no longer start two uploads, and very long descriptions are shortened to fit.
-- Watched folders: one scan runs at a time, a scan Android stops part-way carries on next time, and items that can't be read are reported in the notification.
-- App lock: for a PIN set in this version, a wrong PIN is reported as soon as it is the PIN's length. Turning the phone no longer locks Seeder again, and Seeder's screens are hidden from Recents and screenshots while app lock is on.
-- The widget's play button starts seeding when Seeder is off, instead of starting it paused.
-- Files shared to Seeder while the Create screen is already open are now picked up.
-- Publishing warns when seeding is paused or stopped for that torrent.
-- Re-seeding without All files access says what to allow, instead of saying the files couldn't be found.
-- The peers list on a torrent's page refreshes without holding up the screen.
+- Seeding no longer pauses for brief drop-outs. Losing the internet for a moment (a VPN reconnecting, Wi-Fi handing over) never pauses it, and your other rules only pause seeding once they have lasted 15 seconds.
+- One status everywhere. The app, notification, widget and quick-settings tile always agree: Seeding, Paused by you, Waiting, or Off. The main button always says what it will do: Start, Pause or Resume.
+- New Seeding activity screen: every pause, resume and drop-out, with the time and the reason. Tap the status line on the home screen.
+- When Seeder is waiting, a card says why and offers "Seed anyway for 1 hour" (never overrides the VPN rule).
+- "Seed only when a VPN is on" is now a true lock: every connection goes through the VPN, so if it drops nothing can go out another way.
+- A random listening port instead of 6881, which is often slowed or blocked. You can set your VPN's forwarded port in Settings > Network.
+- New connection check: network, VPN, port, router, incoming connections, DHT and the address people see.
+- Guided tour for new users, replayable from Settings.
+- Rebuilt Help centre: search, quick help, 8 topics and 56 plain-English answers.
+- Shared and ratio are now accurate: counted once, file data only, and kept across pauses.
+- Stop-after-hours and ratio limits no longer stop a torrent again straight after you resume it.
+- Pausing a single torrent now stays paused.
+- Seeder now appears to others as a standard libtorrent app, so it isn't blocked by peers and doesn't name itself.
+- Seeding times with the same start and end now mean all day.
 
 Installs over the earlier version and keeps everything.
