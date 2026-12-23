@@ -2,11 +2,24 @@
 
 <h1 align="center">Seeder</h1>
 
-<p align="center"><b>Make torrents on your phone, seed them and publish them.</b><br>A free Android app. No adverts, no tracking.</p>
+<p align="center"><b>Make torrents on your phone, seed them and publish them, with your data encrypted.</b><br>A free Android app. No adverts, no tracking.</p>
 
 <p align="center"><a href="https://torusapps.com/seeder/"><b>Download Seeder APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/seeder/privacy/">Privacy policy</a></p>
 
 <p align="center"><img src="screens/seeder-1.webp" width="220" alt="Seeder screen 1"> <img src="screens/seeder-2.webp" width="220" alt="Seeder screen 2"> <img src="screens/seeder-3.webp" width="220" alt="Seeder screen 3"></p>
+
+## Security and privacy at a glance
+
+- **Always encrypted.** Your torrents list, listings, history and saved logins are in one file encrypted with AES-256, whether you set a lock or not. Its key never leaves your phone, so a copy of the file taken off the phone can't be opened.
+- **A PIN that locks the data, not just the screen.** Optional, and built with Argon2id. After three wrong tries there's a wait, starting at 30 seconds and rising to 3 hours. Fingerprint or face unlock works too.
+- **Hidden from view.** With app lock on, Seeder's screens can't be seen in Recents or screenshots.
+- **Nothing added to your torrents.** They don't carry the app's name or the time you made them, and other people see a standard torrent app, not Seeder.
+- **Copies kept private.** Files you copy into Seeder stay in its private storage, where other apps and a computer on the USB cable can't normally see them.
+- **VPN lock.** Optional. Every connection goes through your VPN, and if it drops nothing goes out another way.
+- **Safer publishing.** The built-in browser blocks common advert and tracking networks, and saved logins are only filled in on the site's own pages.
+- **Checked, not claimed.** No adverts, no trackers, no analytics, no account. The [X-ray on torusapps.com](https://torusapps.com/seeder/) lists every permission and gives Seeder a privacy score of 88.
+
+Want more? [Seeder Pro](https://github.com/CustomGPTer/seederpro) also finds and removes personal details from your files before you share them, and is open source.
 
 ## About Seeder
 
@@ -56,7 +69,7 @@ Seeder turns any file or folder into a torrent and magnet link, seeds it from yo
 | :---: | :---: | :---: |
 | None | None | Yes |
 
-Full details: [privacy policy](https://torusapps.com/seeder/privacy/) and [terms of use](https://torusapps.com/seeder/terms/).
+BitTorrent is public: people sharing a torrent with you can see your internet address, so use a VPN if that matters to you. Full details: [privacy policy](https://torusapps.com/seeder/privacy/) and [terms of use](https://torusapps.com/seeder/terms/).
 
 ---
 
